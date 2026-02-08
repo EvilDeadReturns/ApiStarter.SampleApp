@@ -1,0 +1,19 @@
+﻿# Visual Studio / .NET
+bin/
+obj/
+*.user
+*.suo
+*.vs
+*.log
+*.vscode/
+*.userosscache
+*.DotSettings.user
+.vs/
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
