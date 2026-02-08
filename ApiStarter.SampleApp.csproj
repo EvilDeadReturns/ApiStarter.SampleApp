@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
 		<TargetFrameworks>net9.0-android;</TargetFrameworks>
@@ -60,12 +60,11 @@
 	</ItemGroup>
 
 	<ItemGroup>
+		<PackageReference Include="Aquila.ApiStarter.Maui" Version="1.0.1" />
 		<PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
 		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="9.0.8" />
 	</ItemGroup>
 
-	<ItemGroup>
-	  <ProjectReference Include="..\Aquila.ApiStarter.Maui\Aquila.ApiStarter.Maui.csproj" />
-	</ItemGroup>
+ 
 
 </Project>
